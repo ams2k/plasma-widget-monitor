@@ -1,4 +1,4 @@
-# Monitor Compacto (Plasma 6)
+# Monitor Compacto (KDE Plasma 6)
 
 Escrito em QML: **não precisa compilar**. Basta empacotar ou instalar a pasta.
 
@@ -44,13 +44,12 @@ kpackagetool6 -t Plasma/Applet -u monitor-compacto.plasmoid
 
 systemctl --user restart plasma-plasmashell
 
-
 **3) Compilação**
 
 O código-fonte está em monitor-compacto-fonte.zip, com um README.md. 
 O widget é feito em QML, então não precisa compilar: o Plasma interpreta o código ao carregar.
 
-3.1) Instale as dependências
+**3.1) Instale as dependências**
 
 sudo pacman -S --needed plasma-workspace libksysguard ksystemstats kirigami kcmutils kpackage qt6-declarative breeze-icons zip unzip
 
